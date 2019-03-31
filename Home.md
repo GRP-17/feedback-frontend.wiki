@@ -9,3 +9,4 @@
 | Cecilia Yang Fan | Front-End Developer | psyyf3@nottingham.ac.uk |
 
 # Topics
+[Understanding React](https://github.com/GRP-17/feedback-frontend/wiki/Understanding-React)
