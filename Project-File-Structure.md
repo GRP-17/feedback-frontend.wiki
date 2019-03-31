@@ -2,7 +2,7 @@
 
 ```
 ├─ feedback-frontend-app
-│  ├─ [public](#public)
+│  ├─ public
 │  │  ├─ favicon.ico
 │  │  ├─ index.html
 │  │  └─ mainfest.json
